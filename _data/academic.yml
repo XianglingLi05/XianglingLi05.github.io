@@ -1,10 +1,11 @@
 discipline: Implantable <br>Biosensing Systems
+group: Li Group
 
 en:
   prefix: ""
   name: Xiangling Li
   skip: Skip to content
-  brand: Implantable Biosensing Systems home
+  brand: Implantable Biosensing Systems, Li Group home
   menu: Menu
   close: Close
   main: Main
@@ -38,7 +39,7 @@ zh-CN:
   prefix: /zh
   name: 李湘凌
   skip: 跳至正文
-  brand: Implantable Biosensing Systems 首页
+  brand: Implantable Biosensing Systems, Li Group 首页
   menu: 菜单
   close: 关闭
   main: 主导航

@@ -24,7 +24,7 @@
   --muted: #52606c;
   --line: #d8e1e6;
   --gap: clamp(18px, 1.9vw, 29px);
-  --bar: 98px;
+  --bar: 112px;
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--bar) + 24px); }
@@ -80,6 +80,11 @@ button svg { display: block; stroke: currentColor; stroke-width: 1.7; fill: none
   pointer-events: none; -webkit-user-drag: none; -webkit-touch-callout: none; user-select: none;
 }
 .discipline { white-space: nowrap; }
+.brand-group {
+  display: block; margin-top: .22em; white-space: nowrap; color: var(--link);
+  font: 700 clamp(12px, .62em, 18px)/1.1 "DM Sans", Arial, sans-serif;
+  letter-spacing: .04em;
+}
 #nav { display: flex; gap: clamp(17px, 2vw, 32px); align-items: center; font-size: clamp(16px, 1.35vw, 19px); }
 #nav a { text-decoration: none; color: var(--ink); padding: 10px 0; }
 #nav a:hover, #nav a[aria-current] { text-decoration: underline; text-underline-offset: .3em; color: var(--navy); }
@@ -314,7 +319,7 @@ sup { font-size: .8em; line-height: 0; }
   .language a { padding-inline: 9px; }
 }
 @media (max-width: 960px) {
-  :root { --bar: 80px; }
+  :root { --bar: 88px; }
   .bar { flex-wrap: wrap; gap: 0 16px; }
   .brand { font-size: clamp(19px, 3.2vw, 25px); gap: 10px; }
   .brand img { width: min(22vw, 176px); }
@@ -361,7 +366,7 @@ sup { font-size: .8em; line-height: 0; }
   .menu-toggle { flex: none; }
 }
 @media (max-width: 570px) {
-  :root { --bar: 72px; --gap: 15px; }
+  :root { --bar: 84px; --gap: 15px; }
   .wrap { width: calc(100% - 40px); }
   .brand { font-size: clamp(16px, 4vw, 20px); gap: 8px; }
   .brand img { width: 25vw; min-width: 22vw; }
