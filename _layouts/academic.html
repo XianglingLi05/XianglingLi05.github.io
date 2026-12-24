@@ -17,18 +17,18 @@
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:image" content="{{ site.url }}/static/images/xiangling-li.jpg">
-  <link rel="icon" type="image/svg+xml" href="/static/mark.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/static/microneedle-icon.png">
   <link rel="preload" href="/static/fonts/dm-sans-400Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/static/fonts/dm-sans-700Bold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="/static/site.css">
+  <link rel="stylesheet" href="/static/site.css?v={{ site.time | date: '%s' }}">
   <script src="/static/site.js" defer></script>
 </head>
 <body id="top" class="{{ page.section }}">
   <a href="#main" class="skip">{{ ui.skip }}</a>
   <header class="masthead">
     <div class="wrap bar">
-      <a class="brand" href="{{ ui.prefix }}/" aria-label="{{ ui.brand }}">
-        <img src="/static/mark.svg" alt="" width="51" height="51">
+      <a class="brand" href="{{ ui.prefix }}/" aria-label="{{ ui.brand }}" draggable="false">
+        <img src="/static/images/microneedle-system.webp" alt="" width="440" height="150" draggable="false">
         <span class="brand-name">{{ ui.name }}</span>
         <span class="discipline">{{ ui.discipline }}</span>
       </a>
