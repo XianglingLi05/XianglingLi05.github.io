@@ -1,0 +1,58 @@
+---
+layout: academic
+section: publications
+title: Publications | Xiangling Li
+description: Journal articles and preprints by Xiangling Li on flexible bioelectronics, microneedles, biosensors and therapeutic systems.
+permalink: /publications/
+redirect_from:
+  - /publication/
+  - /publications.html
+---
+<header class="page-intro pub-head">
+  <div class="section-title">
+    <h1>Publications</h1>
+    <a href="https://scholar.google.com/citations?user=-D4V2wkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+  </div>
+  <p><span><sup>†</sup> Equal contribution</span> <span><sup>*</sup> Corresponding author</span></p>
+</header>
+<div class="paper-tools" role="search" aria-label="Filter publications" hidden>
+  <label class="search-box">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/></svg>
+    <input type="search" placeholder="Search titles, authors, journals or DOI" aria-label="Search titles, authors, journals or DOI">
+  </label>
+  <select aria-label="Publication year">
+    <option value="">All years</option>
+  </select>
+  <button type="button">Reset</button>
+  <output aria-live="polite"></output>
+</div>
+<p class="no-results" hidden>No publications match these filters. Try another search term or select all years.</p>
+
+<ol class="papers" reversed>
+  {% for paper in site.data.papers %}
+  <li id="paper-{{ paper.id }}" class="paper" value="{{ paper.id }}" data-year="{{ paper.year }}">
+    <span class="paper-id" aria-hidden="true">{{ paper.id }}.</span>
+    <div>
+      <h2><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }} <span aria-hidden="true">↗</span></a></h2>
+      <p class="authors">{{ paper.authors | escape | replace: 'Xiangling Li', '<strong>Xiangling Li</strong>' | replace: '†', '<sup>†</sup>' | replace: '*', '<sup>*</sup>' }}</p>
+      <p class="journal"><em>{{ paper.journal | escape }}</em> {{ paper.citation }} ({{ paper.year }}){% if paper.preprint %} · Preprint{% endif %}</p>
+      {% if paper.id == 22 %}
+      <div class="coverage">
+        <a href="https://www.nature.com/articles/s41551-026-01879-1">Nature Biomedical Engineering · 2026 in review</a>
+        <a href="https://www.nature.com/articles/s44460-026-00049-9">Nature Sensors highlight</a>
+        <a href="https://www.nature.com/articles/s44222-026-00432-8">Nature Reviews Bioengineering highlight</a>
+        <a href="https://www.mgtv.com/b/820868/24313360.html">Hunan TV interview</a>
+        <a href="https://www.webofscience.com/wos/alldb/full-record/WOS:001678413600001">ESI Highly Cited Paper</a>
+      </div>
+      {% endif %}
+      {% if paper.id == 11 %}
+      <div class="coverage">
+        <a href="https://www.most.gov.cn/gnwkjdt/202107/t20210701_175582.html">Ministry of Science and Technology of China</a>
+        <a href="https://www.advancedsciencenews.com/a-smart-microneedle-patch-to-monitor-and-manage-diabetes/">Advanced Science News</a>
+        <a href="https://www.webofscience.com/wos/alldb/full-record/WOS:000657398900001">ESI Highly Cited Paper</a>
+      </div>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>

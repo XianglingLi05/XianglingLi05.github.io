@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:site_name" content="Xiangling Li">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/static/images/xiangling-li.jpg">
+  <link rel="icon" type="image/svg+xml" href="/static/mark.svg">
+  <link rel="preload" href="/static/fonts/dm-sans-400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/static/fonts/dm-sans-700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/static/site.css">
+  <script src="/static/site.js" defer></script>
+</head>
+<body id="top" class="{{ page.section }}">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="Xiangling Li home">
+        <img src="/static/mark.svg" alt="" width="51" height="51">
+        <span>Xiangling Li</span>
+        <span class="discipline">Bioelectronics<br>&amp; Medicine</span>
+      </a>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" hidden>
+        <span>Menu</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
+      </button>
+      <nav id="nav" aria-label="Main">
+        <a href="/"{% if page.section == 'home' %} aria-current="page"{% endif %}>Home</a>
+        <a href="/research/"{% if page.section == 'research' %} aria-current="page"{% endif %}>Research</a>
+        <a href="/about/"{% if page.section == 'about' %} aria-current="page"{% endif %}>About</a>
+        <a href="/publications/"{% if page.section == 'publications' %} aria-current="page"{% endif %}>Publications</a>
+        <a href="/#news">News</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    {{ content }}
+  </main>
+
+  <footer id="contact" tabindex="-1">
+    <div class="wrap">
+      <div class="contacts">
+        <div>
+          <h2>Contact</h2>
+          <p>I welcome questions about my research and proposals for collaboration.</p>
+          <a class="email" href="mailto:lixiangling05@outlook.com">lixiangling05@outlook.com</a>
+        </div>
+        <nav aria-label="Academic profiles" class="foot-links">
+          <a href="https://scholar.google.com/citations?user=-D4V2wkAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-8177-9719">ORCID</a>
+          <a href="https://www.researchgate.net/profile/Xiangling-Li-8">ResearchGate</a>
+          <a href="https://www.linkedin.com/in/xiangling-li-680931182/">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="colophon">
+        <small>© {{ site.time | date: '%Y' }} Xiangling Li</small>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
