@@ -2,7 +2,7 @@
 layout: academic
 section: research
 title: Research | Xiangling Li
-description: Bioresorbable organ sensors, stretchable electronics, multiplexed microneedle arrays, closed-loop therapy and neural interfaces.
+description: Subcutaneous sensing and implantable bioelectronics for measuring interstitial fluid biomarkers, guiding drug delivery and monitoring internal organs during and after surgery.
 permalink: /research/
 redirect_from:
   - /portfolio/
@@ -10,31 +10,34 @@ redirect_from:
 ---
 <header class="page-intro">
   <h1>Research</h1>
-  <p>How can we follow chemical changes inside the body while disturbing the surrounding tissue as little as possible? I use microscale fabrication and electrochemistry to build sensors that bend, stretch and, in some cases, dissolve after use.</p>
+  <p>I study how electrochemical sensors interact with living tissue. For <a href="#biosensors">subcutaneous monitoring</a>, I develop methods to recalibrate sensors as they track molecules in interstitial fluid. For <a href="#organ-monitoring">sensing inside organs</a>, I design stretchable implants that hold each electrode in place as the tissue moves, so we can compare biochemical changes across sites.</p>
 </header>
 
 <article class="study" id="stretchable">
   <div class="study-copy">
     <h2>Stretchable electronics</h2>
-    <p>Organs move with each breath. To keep the electrodes in place as the tissue changes shape, we connected the microneedles with serpentine traces. These curved paths unfold under strain while maintaining an electrical connection to each sensing site.</p>
+    <p>A sensor implanted in a kidney moves with every breath. We connect individual microneedles with thin, serpentine metal traces. As the tissue stretches, the curves unfold, letting the electrodes move with the tissue while staying electrically connected.</p>
+    <p>We roll the leads into a bioresorbable electronic suture. This single thread carries signals from multiple sites inside the organ to a wireless readout module on the skin.</p>
+    <h3 class="study-label">Selected publications</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1038/s41551-025-01609-z">Nature Biomedical Engineering (2026) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1007/s40820-022-00818-4">Nano-Micro Letters (2022) <span aria-hidden="true">↗</span></a>
     </div>
   </div>
   <figure>
-    <div class="figure-window microneedle-base">
-      <img src="/static/images/microneedles.webp" alt="An electronic module with fine flexible interconnects resting in an open hand" width="1023" height="1541">
+    <div class="study-photo">
+      <img src="/static/images/barbed-microneedles.webp" width="1000" height="656" alt="Barbed microneedles connected by wavy metal traces. The scale bar at lower right represents 1 mm." draggable="false">
     </div>
-    <figcaption>The sensor array and its wireless electronics.</figcaption>
+    <figcaption>Barbed microneedles and serpentine interconnects. <span class="scale-credit">Scale bar based on the <a href="https://ouyanggroup.com/">Ouyang Group</a> photograph.</span></figcaption>
   </figure>
 </article>
 
 <article class="study" id="biosensors">
   <div class="study-copy">
     <h2>Self-calibrating microneedle biosensors</h2>
-    <p>A sensor’s response can drift even when the concentration of a molecule stays the same. We integrated calibration into a microneedle electrode array to correct for this change while the sensor remains in place.</p>
-    <p>We used the array to map nine biomarkers in interstitial fluid, including glucose, cholesterol and lactate, in rat models of diabetes.</p>
+    <p>We developed a microneedle array that tracks nine biochemical indicators in subcutaneous interstitial fluid, including glucose, cholesterol, lactate and pH. Over time, a change in the sensor’s response can mimic a change in concentration.</p>
+    <p>To correct this drift in place, hollow microneedles deliver solutions of known concentration to the electrodes. In healthy and diabetic rats, recalibration brought glucose and cholesterol readings closer to reference measurements.</p>
+    <h3 class="study-label">Selected publications</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1016/j.xinn.2024.100781">The Innovation (2025) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1039/D2BM01975B">Biomaterials Science (2023) <span aria-hidden="true">↗</span></a>
@@ -42,7 +45,7 @@ redirect_from:
   </div>
   <figure>
     <div class="figure-window electrodes">
-      <img src="/static/images/electrodes.webp" alt="A flexible microneedle electrode array connected to a circuit board beside a coin for scale" width="670" height="684" loading="lazy">
+      <img draggable="false" src="/static/images/electrodes.webp" alt="A flexible microneedle electrode array connected to a circuit board beside a coin for scale" width="670" height="684" loading="lazy">
     </div>
     <figcaption>Microneedle electrodes and the readout circuit.</figcaption>
   </figure>
@@ -51,8 +54,9 @@ redirect_from:
 <article class="study" id="therapy">
   <div class="study-copy">
     <h2>Closed-loop therapy</h2>
-    <p>Can a molecular measurement guide the next dose of a drug? We paired a glucose sensor with a wearable insulin delivery device. The glucose reading guides delivery of insulin through mesoporous microneedles using an electrical current.</p>
-    <p>We also explored this principle in a wireless contact lens that senses and regulates pressure inside the eye.</p>
+    <p>We paired two mesoporous microneedle patches with a flexible control circuit. One patch uses a small electric current to extract glucose from interstitial fluid beneath the skin. The circuit uses the glucose reading to control insulin delivery through the second patch.</p>
+    <p>In diabetic rats, this feedback reduced elevated blood glucose. In a separate study, we integrated pressure sensing and electrically controlled drug delivery into a wireless contact lens to regulate intraocular pressure.</p>
+    <h3 class="study-label">Selected publications</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1002/advs.202100827">Advanced Science (2021) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1038/s41467-022-29860-x">Nature Communications (2022) <span aria-hidden="true">↗</span></a>
@@ -60,7 +64,7 @@ redirect_from:
   </div>
   <figure>
     <div class="figure-window loop">
-      <img src="/static/images/closed-loop.webp" alt="A wearable microneedle system with two patches, flexible electronics and a smartphone glucose display" width="780" height="577" loading="lazy">
+      <img draggable="false" src="/static/images/closed-loop.webp" alt="A wearable microneedle system with two patches, flexible electronics and a smartphone glucose display" width="780" height="577" loading="lazy">
     </div>
     <figcaption>Wireless glucose sensing and insulin delivery.</figcaption>
   </figure>
@@ -69,23 +73,24 @@ redirect_from:
 <article class="study" id="organ-monitoring">
   <div class="study-copy">
     <h2>Monitoring organ health during and after surgery</h2>
-    <p>A blood test can miss a change confined to a small region of an organ. We built an array of 3D-printed, barbed microneedles that anchor to soft tissue and measure oxygen, metabolites and electrolytes at multiple sites.</p>
-    <p>In rodent models, the array tracked local biochemical changes for seven days. An electrical signal initiates device breakdown after monitoring, so the implant can resorb without a second operation to retrieve it.</p>
+    <p>A blood sample cannot tell us which part of an organ is losing oxygen. We use 3D-printed microneedles with backward-facing barbs to anchor sensors at several sites within an organ. Each electrode can be read independently.</p>
+    <p>In rats, we mapped changes in kidney oxygen levels during ischemia and tracked kidney glucose for seven days after surgery. In the intestine, we recorded electrolyte levels alongside electrical activity. After monitoring, an electrical signal triggers breakdown of the implant so the body can absorb it.</p>
+    <h3 class="study-label">Publication and coverage</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1038/s41551-025-01609-z">Nature Biomedical Engineering (2026) <span aria-hidden="true">↗</span></a>
       <a href="/publications/#paper-22">Research highlights <span aria-hidden="true">→</span></a>
     </div>
   </div>
   <figure>
-    <div class="figure-window microneedle-top">
-      <img src="/static/images/microneedles.webp" alt="Barbed microneedles and the gold-colored stretchable array on a thin transparent support" width="1023" height="1541">
+    <div class="study-photo">
+      <img src="/static/images/stretchable-array.webp" width="1000" height="702" alt="A flexible microneedle array held by tweezers. The scale bar at lower left represents 1 cm." draggable="false" loading="lazy">
     </div>
-    <figcaption>Barbed microneedles on a stretchable array.</figcaption>
+    <figcaption>Bioresorbable array for sensing inside organs. <span class="scale-credit">Scale bar based on the <a href="https://ouyanggroup.com/">Ouyang Group</a> photograph.</span></figcaption>
   </figure>
 </article>
 
 <section class="interests" aria-labelledby="interests-title">
-  <h2 id="interests-title">Research interests in neural bioelectronics</h2>
+  <h2 id="interests-title">Future directions in neural bioelectronics</h2>
   <div class="directions">
     <article id="neurochemistry">
       <img src="/static/images/synapse.jpg" alt="Illustration of neurotransmitters crossing a synapse" loading="lazy" width="360" height="360">

@@ -1,0 +1,36 @@
+# Web-sized previews only. The first two scale bars are part of the images.
+- file: barbed-microneedles.webp
+  width: 1000
+  height: 656
+  en: Barbed microneedles
+  zh: 倒刺微针特写
+  alt_en: Rows of barbed microneedles joined by serpentine traces. Scale bar, 1 mm.
+  alt_zh: 倒刺微针由蛇形导线连接，标尺为 1 mm。
+- file: stretchable-array.webp
+  width: 1000
+  height: 702
+  en: Stretchable sensor array
+  zh: 可拉伸微针阵列
+  alt_en: A stretchable microneedle array on a transparent support held with tweezers. Scale bar, 1 cm.
+  alt_zh: 镊子夹持透明薄膜上的可拉伸微针阵列，标尺为 1 cm。
+- file: electronic-suture.webp
+  width: 950
+  height: 980
+  en: Electronic suture
+  zh: 微针阵列与电子缝线
+  alt_en: An electronic suture connects the microneedle array to a curved surgical needle.
+  alt_zh: 电子缝线将微针阵列与弧形缝合针连接。
+- file: wireless-array.webp
+  width: 795
+  height: 980
+  en: Wireless readout
+  zh: 微针阵列与无线读出模块
+  alt_en: A microneedle array resting on a finger connects to a wireless circuit in the palm.
+  alt_zh: 手指上的微针阵列通过电子缝线连接掌心的无线读出电路。
+- file: array-circuit.webp
+  width: 1000
+  height: 780
+  en: Multichannel sensor system
+  zh: 多通道微针传感系统
+  alt_en: A palm-sized assembly of stretchable interconnects and a flexible readout circuit.
+  alt_zh: 手掌上展示的多通道微针阵列、可拉伸互连线和柔性读出电路。

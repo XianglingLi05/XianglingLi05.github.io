@@ -60,6 +60,98 @@
   window.addEventListener('scroll', updateHeader, { passive: true });
   window.addEventListener('hashchange', updateHeader);
 
+  // Discourage direct image saving without blocking selection of the research text.
+  document.querySelectorAll('.reel-stage, .slide, .study-photo, .figure-window, .directions img').forEach(surface => {
+    surface.addEventListener('contextmenu', event => event.preventDefault());
+    surface.addEventListener('dragstart', event => event.preventDefault());
+  });
+
+  const reel = document.querySelector('.reel');
+  if (reel) {
+    const stage = reel.querySelector('.reel-stage');
+    const images = [...stage.querySelectorAll('img')];
+    const caption = reel.querySelector('.reel-caption');
+    const count = reel.querySelector('.reel-count');
+    const toggle = reel.querySelector('.reel-toggle');
+    let current = 0;
+    let playing = !motion.matches;
+    let inView = true;
+    let timer, start;
+
+    function schedule() {
+      clearTimeout(timer);
+      if (playing && inView && !document.hidden && !start) {
+        timer = setTimeout(() => advance(1), 4800);
+      }
+    }
+    function updatePhoto() {
+      caption.textContent = images[current].dataset.caption;
+      count.textContent = (current + 1) + ' / ' + images.length;
+      schedule();
+    }
+    function setPlaying(value) {
+      playing = value;
+      toggle.classList.toggle('paused', !playing);
+      toggle.setAttribute('aria-label', playing ? toggle.dataset.pause : toggle.dataset.play);
+      caption.setAttribute('aria-live', playing ? 'off' : 'polite');
+      schedule();
+    }
+    function advance(direction) {
+      const previous = images[current];
+      current = (current + direction + images.length) % images.length;
+      const next = images[current];
+      for (const image of images) {
+        image.getAnimations().forEach(animation => animation.cancel());
+        image.hidden = image !== next;
+        image.setAttribute('aria-hidden', image !== next);
+      }
+      if (!motion.matches) {
+        previous.hidden = false;
+        const timing = { duration: 670, easing: 'cubic-bezier(.55, .05, .25, 1)' };
+        const shift = offset => ({ transform: 'translateX(' + offset * 100 + '%)' });
+        const exit = previous.animate([shift(0), shift(-direction)], { ...timing, fill: 'forwards' });
+        next.animate([shift(direction), shift(0)], timing);
+        exit.onfinish = () => {
+          if (previous !== images[current]) previous.hidden = true;
+          exit.cancel();
+        };
+      }
+      updatePhoto();
+    }
+    reel.querySelector('.reel-back').addEventListener('click', () => advance(-1));
+    reel.querySelector('.reel-next').addEventListener('click', () => advance(1));
+    toggle.addEventListener('click', () => setPlaying(!playing));
+    reel.addEventListener('keydown', event => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+      event.preventDefault();
+      advance(event.key === 'ArrowRight' ? 1 : -1);
+    });
+    stage.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0) return;
+      start = { x: event.clientX, y: event.clientY };
+      stage.setPointerCapture(event.pointerId);
+      schedule();
+    });
+    stage.addEventListener('pointerup', event => {
+      if (!event.isPrimary || !start) return;
+      const dx = event.clientX - start.x;
+      const dy = event.clientY - start.y;
+      start = null;
+      if (Math.abs(dx) > Math.max(32, Math.abs(dy))) advance(dx < 0 ? 1 : -1);
+      else schedule();
+    });
+    stage.addEventListener('lostpointercapture', () => { start = null; schedule(); });
+    motion.addEventListener('change', () => setPlaying(!motion.matches));
+    document.addEventListener('visibilitychange', schedule);
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      schedule();
+    }).observe(stage);
+    reel.querySelector('.reel-bar').hidden = false;
+    setPlaying(playing);
+    updatePhoto();
+  }
+
   const list = document.querySelector('.slides');
   if (list) {
     const back = document.querySelector('.previous');

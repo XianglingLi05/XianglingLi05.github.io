@@ -3,36 +3,39 @@ layout: academic
 lang: zh-CN
 section: research
 title: 研究方向 | 李湘凌
-description: 器官内部原位传感、可拉伸电子器件、自校准微针生物传感器、闭环治疗与神经接口。
+description: 研究聚焦于皮下组织间液监测与器官内部原位传感，涵盖可拉伸电子器件、自校准微针生物传感器、闭环治疗和围术期器官健康监测。
 permalink: /zh/research/
 ---
 <header class="page-intro">
   <h1>研究方向</h1>
-  <p>如何在尽量减少组织损伤的同时，持续监测体内的生化变化？我结合微纳加工与电化学技术，研发能随组织弯曲、拉伸的传感器，其中一些器件在使用后还可被机体吸收。</p>
+  <p>我的研究聚焦于传感器与活体组织之间的界面。在<a href="#biosensors">皮下组织间液监测</a>中，我利用原位自校准技术校正传感器漂移。在<a href="#organ-monitoring">器官内部原位传感</a>中，我通过可拉伸的植入式电极阵列，让每根微针随组织运动并固定在原来的测量位点，追踪不同区域的生化变化。</p>
 </header>
 
 <article class="study" id="stretchable">
   <div class="study-copy">
     <h2>可拉伸电子器件</h2>
-    <p>器官会随呼吸而运动。为了在组织变形时保持电极位置稳定，我们用蛇形导线连接微针。受到拉伸时，弯曲的导线逐渐展开，使各个传感位点始终保持电连接。</p>
+    <p>呼吸会带动肾脏等器官运动。为了让植入式电极随组织一起形变，我们用蛇形金属导线连接各根微针。组织拉伸时，弯曲的导线逐渐展开，使阵列在形变过程中保持电连接。</p>
+    <p>我们将多通道引线卷成一根可生物吸收的电子缝线，把器官内部多个位点的电信号传到体表的无线读出模块。</p>
+    <h3 class="study-label">代表性论文</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1038/s41551-025-01609-z">Nature Biomedical Engineering (2026) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1007/s40820-022-00818-4">Nano-Micro Letters (2022) <span aria-hidden="true">↗</span></a>
     </div>
   </div>
   <figure>
-    <div class="figure-window microneedle-base">
-      <img src="/static/images/microneedles.webp" alt="手掌上的电子模块及纤细的柔性互连线" width="1023" height="1541">
+    <div class="study-photo">
+      <img src="/static/images/barbed-microneedles.webp" width="1000" height="656" alt="蛇形金属导线连接成排的倒刺微针，右下方标尺为 1 mm。" draggable="false">
     </div>
-    <figcaption>传感器阵列及其无线电子模块。</figcaption>
+    <figcaption>倒刺微针与蛇形互连结构。 <span class="scale-credit">标尺参照 <a href="https://ouyanggroup.com/">Ouyang Group</a> 官网照片。</span></figcaption>
   </figure>
 </article>
 
 <article class="study" id="biosensors">
   <div class="study-copy">
     <h2>自校准微针生物传感器</h2>
-    <p>即使待测分子的浓度保持不变，传感器的读数也可能随时间发生漂移。我们将校准功能集成到微针电极阵列中，使传感器能够在原位校正漂移。</p>
-    <p>在糖尿病大鼠模型中，我们利用该阵列绘制了皮下组织间液中九种生物标志物的浓度分布图，其中包括葡萄糖、胆固醇和乳酸。</p>
+    <p>我们研发的微针电极阵列可同步监测皮下组织间液中的九项生化指标，包括葡萄糖、胆固醇、乳酸和 pH。随着传感器在体内留置时间延长，即使待测物浓度不变，电极的响应也可能发生漂移。</p>
+    <p>我们通过空心微针将已知浓度的校准液送至电极表面，在原位校正传感器的响应。在健康大鼠和糖尿病大鼠中，校准后的葡萄糖和胆固醇读数更接近参考测量值。</p>
+    <h3 class="study-label">代表性论文</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1016/j.xinn.2024.100781">The Innovation (2025) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1039/D2BM01975B">Biomaterials Science (2023) <span aria-hidden="true">↗</span></a>
@@ -40,7 +43,7 @@ permalink: /zh/research/
   </div>
   <figure>
     <div class="figure-window electrodes">
-      <img src="/static/images/electrodes.webp" alt="柔性微针电极阵列与电路板相连，旁边的硬币用于对比尺寸" width="670" height="684" loading="lazy">
+      <img draggable="false" src="/static/images/electrodes.webp" alt="柔性微针电极阵列与电路板相连，旁边的硬币用于对比尺寸" width="670" height="684" loading="lazy">
     </div>
     <figcaption>微针电极与信号读出电路。</figcaption>
   </figure>
@@ -49,8 +52,9 @@ permalink: /zh/research/
 <article class="study" id="therapy">
   <div class="study-copy">
     <h2>闭环治疗</h2>
-    <p>能否根据实时测得的分子浓度调节给药剂量？我们将葡萄糖传感器与可穿戴胰岛素递送装置相结合。系统根据葡萄糖读数控制胰岛素的递送，利用电流驱动胰岛素通过介孔微针进入皮下组织。</p>
-    <p>我们还将这一思路应用于无线智能隐形眼镜，实现了眼压的监测与调控。</p>
+    <p>我们通过柔性电路将两枚介孔微针贴片连接起来。一枚贴片通过反向离子电渗从皮下组织间液中提取葡萄糖并测量其浓度，控制电路根据读数驱动另一枚贴片，通过离子电渗递送胰岛素。</p>
+    <p>这种闭环给药方式缓解了糖尿病大鼠的高血糖。我们还将眼压传感与电控给药集成到无线智能隐形眼镜中，用于监测和调节眼压。</p>
+    <h3 class="study-label">代表性论文</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1002/advs.202100827">Advanced Science (2021) <span aria-hidden="true">↗</span></a>
       <a href="https://doi.org/10.1038/s41467-022-29860-x">Nature Communications (2022) <span aria-hidden="true">↗</span></a>
@@ -58,7 +62,7 @@ permalink: /zh/research/
   </div>
   <figure>
     <div class="figure-window loop">
-      <img src="/static/images/closed-loop.webp" alt="由两枚贴片和柔性电路组成的可穿戴微针系统，手机端显示葡萄糖读数" width="780" height="577" loading="lazy">
+      <img draggable="false" src="/static/images/closed-loop.webp" alt="由两枚贴片和柔性电路组成的可穿戴微针系统，手机端显示葡萄糖读数" width="780" height="577" loading="lazy">
     </div>
     <figcaption>无线葡萄糖监测与胰岛素递送。</figcaption>
   </figure>
@@ -67,23 +71,24 @@ permalink: /zh/research/
 <article class="study" id="organ-monitoring">
   <div class="study-copy">
     <h2>围术期器官健康监测</h2>
-    <p>当生化变化仅发生在器官的局部区域时，血液检测可能难以发现。为了实现器官内部原位传感，我们利用 3D 打印技术制备了带倒刺的微针阵列。倒刺将微针固定在柔软的组织中，使阵列能同时监测多个位点的氧、代谢物和电解质水平。</p>
-    <p>在啮齿动物模型中，微针阵列连续七天记录了器官局部的生化变化。监测结束后，可通过电信号触发器件降解，使其逐步被机体吸收，无需再次手术取出。</p>
+    <p>当肾脏局部供血不足时，仅凭血液检测很难判断缺氧发生在哪里。我们通过 3D 打印制备带倒刺的微针，将电极固定在器官内部的不同位置。每根微针可独立读取信号，用于绘制局部生化变化的空间分布图。</p>
+    <p>在大鼠模型中，我们记录了肾脏缺血时不同区域的氧水平变化，并在术后持续监测肾组织中的葡萄糖达七天。在肠道中，我们同步记录电解质水平和肠道电活动。监测结束后，电信号可触发植入器件解体，随后由机体逐步吸收。</p>
+    <h3 class="study-label">论文与报道</h3>
     <div class="inline-links">
       <a href="https://doi.org/10.1038/s41551-025-01609-z">Nature Biomedical Engineering (2026) <span aria-hidden="true">↗</span></a>
       <a href="/zh/publications/#paper-22">相关报道 <span aria-hidden="true">→</span></a>
     </div>
   </div>
   <figure>
-    <div class="figure-window microneedle-top">
-      <img src="/static/images/microneedles.webp" alt="透明薄膜上的倒刺微针与金色可拉伸阵列" width="1023" height="1541">
+    <div class="study-photo">
+      <img src="/static/images/stretchable-array.webp" width="1000" height="702" alt="镊子夹持的可拉伸微针阵列，左下方标尺为 1 cm。" draggable="false" loading="lazy">
     </div>
-    <figcaption>可拉伸阵列上的倒刺微针。</figcaption>
+    <figcaption>用于器官内部原位传感的可生物吸收微针阵列。 <span class="scale-credit">标尺参照 <a href="https://ouyanggroup.com/">Ouyang Group</a> 官网照片。</span></figcaption>
   </figure>
 </article>
 
 <section class="interests" aria-labelledby="interests-title">
-  <h2 id="interests-title">神经生物电子学研究方向</h2>
+  <h2 id="interests-title">神经生物电子学研究展望</h2>
   <div class="directions">
     <article id="neurochemistry">
       <img src="/static/images/synapse.jpg" alt="神经递质跨突触传递示意图" loading="lazy" width="360" height="360">

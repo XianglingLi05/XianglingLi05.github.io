@@ -2,84 +2,113 @@
 layout: academic
 lang: zh-CN
 section: home
-title: 李湘凌 | 生物电子学与医学
-description: 李湘凌的学术主页，介绍面向精准医疗的柔性生物电子器件、器官内部原位传感与闭环治疗研究，以及学术论文和最新动态。
+title: 李湘凌 | 皮下传感与植入式生物电子技术
+description: 李湘凌的学术主页。研究方向包括皮下组织间液连续监测、微针传感器原位自校准、闭环药物递送和器官内部原位传感。
 permalink: /zh/
 ---
-<section class="showcase" aria-label="研究亮点" aria-roledescription="轮播图">
-  <ul class="slides" id="highlights" tabindex="0" aria-label="研究方向">
-    <li>
-      <a class="slide array" href="/zh/research/#stretchable">
-        <img src="/static/images/microneedles.webp" alt="" fetchpriority="high">
-        <strong>可拉伸电子器件</strong>
-        <span>让柔性传感器阵列随组织运动而伸展</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide fabrication" href="/zh/research/#biosensors">
-        <img src="/static/images/fabrication.webp" alt="">
-        <strong>自校准微针生物传感器</strong>
-        <span>同步检测皮下组织间液中的多种生物标志物</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide circuitry" href="/zh/research/#therapy">
-        <img src="/static/images/chip.webp" alt="">
-        <strong>闭环治疗</strong>
-        <span>根据葡萄糖监测结果调节胰岛素递送</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide hand" href="/zh/research/#organ-monitoring">
-        <img src="/static/images/microneedles.webp" alt="">
-        <strong>围术期器官健康监测</strong>
-        <span>利用可生物吸收微针，监测术中和术后器官内部的生化变化</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide synapse" href="/zh/research/#neurochemistry">
-        <img src="/static/images/synapse.jpg" alt="">
-        <strong>神经化学传感</strong>
-        <span>检测神经元之间传递的化学信号</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide neural" href="/zh/research/#neural-interfaces">
-        <img src="/static/images/probes.webp" alt="" loading="lazy">
-        <strong>神经接口</strong>
-        <span>开发用于脑机接口的植入式电极</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide soft" href="/zh/research/#autonomic">
-        <img src="/static/images/neural-interface.jpg" alt="" loading="lazy">
-        <strong>柔性植入器件</strong>
-        <span>构建与自主神经系统长期稳定接触的柔性接口</span>
-      </a>
-    </li>
-  </ul>
-  <button type="button" class="step previous" aria-controls="highlights" aria-label="上一个研究方向" hidden>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg>
-  </button>
-  <button type="button" class="step next" aria-controls="highlights" aria-label="下一个研究方向" hidden>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg>
-  </button>
-</section>
+<div class="home-lead">
+  <section class="reel" aria-label="微针器件实物图" aria-roledescription="轮播图">
+    <div class="reel-stage" id="device-photos">
+      {% for photo in site.data.devices %}
+      <img src="/static/images/{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt_zh }}"
+           data-caption="{{ photo.zh }}" draggable="false"{% if forloop.first %} fetchpriority="high"{% else %} hidden{% endif %}>
+      {% endfor %}
+    </div>
+    <div class="reel-bar" hidden>
+      <span class="reel-caption"></span>
+      <div class="reel-controls">
+        <button type="button" class="reel-back" aria-controls="device-photos" aria-label="上一张照片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg>
+        </button>
+        <span class="reel-count"></span>
+        <button type="button" class="reel-next" aria-controls="device-photos" aria-label="下一张照片">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>
+        </button>
+        <button type="button" class="reel-toggle" aria-controls="device-photos" data-pause="暂停轮播" data-play="播放轮播">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="play" d="M6 3v18l14-9z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
 
-<section class="intro" aria-labelledby="welcome">
-  <div>
-    <h1 id="welcome">面向精准医疗的生物电子学</h1>
-    <p>我是<a href="/zh/about/" class="name">李湘凌</a>。我研发柔性传感器，用于监测体内的生化变化，例如皮下组织间液中的葡萄糖浓度，以及手术过程中器官内部的氧水平。</p>
-    <p>我的研究结合微纳加工、电化学与无线电子技术，关注传感器如何在组织运动时保持稳定接触，并长期提供准确的测量结果。我也探索如何利用这些数据指导治疗。例如，我们将微针葡萄糖传感器与胰岛素递送贴片相结合，根据监测结果调节胰岛素递送。</p>
+  <section class="intro" aria-labelledby="welcome">
+    <div class="intro-title">
+      <h1 id="welcome">皮下传感与<span>植入式生物电子技术</span></h1>
+      <a class="portrait" href="/zh/about/" aria-label="了解李湘凌">
+        <img src="/static/images/xiangling-li.jpg" alt="李湘凌" width="480" height="639">
+      </a>
+    </div>
+    <p>我是<a href="/zh/about/" class="name">李湘凌</a>。我的研究聚焦于皮下组织间液的连续监测和器官内部原位传感。</p>
+    <p>我用自校准微针监测皮下的代谢物和电解质，并研究如何根据葡萄糖读数调控胰岛素递送。针对围术期监测，我研发可拉伸、可生物吸收的植入式传感器，追踪肾脏等器官局部的氧合与代谢变化。</p>
     <div class="inline-links">
       <a href="/zh/about/">个人简介 <span aria-hidden="true">→</span></a>
       <a href="https://scholar.google.com/citations?user=-D4V2wkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
       <a href="https://orcid.org/0000-0002-8177-9719">ORCID <span aria-hidden="true">↗</span></a>
     </div>
+  </section>
+</div>
+
+<section class="showcase" aria-labelledby="topics-heading">
+  <h2 id="topics-heading">研究亮点</h2>
+  <div class="topics-window">
+    <ul class="slides" id="highlights" tabindex="0" aria-label="研究方向">
+      <li>
+        <a class="slide array" href="/zh/research/#stretchable">
+          <img src="/static/images/barbed-microneedles.webp" alt="" draggable="false">
+          <strong>可拉伸电子器件</strong>
+          <span>随软组织伸展的微针阵列</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide fabrication" href="/zh/research/#biosensors">
+          <img src="/static/images/fabrication.webp" alt="" draggable="false">
+          <strong>自校准微针生物传感器</strong>
+          <span>同步监测皮下九项生化指标</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide circuitry" href="/zh/research/#therapy">
+          <img src="/static/images/chip.webp" alt="" draggable="false">
+          <strong>闭环治疗</strong>
+          <span>根据葡萄糖读数调控胰岛素递送</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide hand" href="/zh/research/#organ-monitoring">
+          <img src="/static/images/array-circuit.webp" alt="" draggable="false">
+          <strong>围术期器官健康监测</strong>
+          <span>用可生物吸收的植入器件监测肾脏和肠道</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide synapse" href="/zh/research/#neurochemistry">
+          <img src="/static/images/synapse.jpg" alt="" draggable="false">
+          <strong>神经化学传感</strong>
+          <span>检测神经元之间传递的化学信号</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide neural" href="/zh/research/#neural-interfaces">
+          <img src="/static/images/probes.webp" alt="" draggable="false" loading="lazy">
+          <strong>神经接口</strong>
+          <span>开发用于脑机接口的植入式电极</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide soft" href="/zh/research/#autonomic">
+          <img src="/static/images/neural-interface.jpg" alt="" draggable="false" loading="lazy">
+          <strong>柔性植入器件</strong>
+          <span>构建与自主神经系统长期稳定接触的柔性接口</span>
+        </a>
+      </li>
+    </ul>
+    <button type="button" class="step previous" aria-controls="highlights" aria-label="上一个研究方向" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg>
+    </button>
+    <button type="button" class="step next" aria-controls="highlights" aria-label="下一个研究方向" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg>
+    </button>
   </div>
-  <a class="portrait" href="/zh/about/" aria-label="了解李湘凌">
-    <img src="/static/images/xiangling-li.jpg" alt="李湘凌" width="480" height="639">
-  </a>
 </section>
 
 <section id="news" class="news" aria-labelledby="news-heading">

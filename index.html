@@ -1,84 +1,113 @@
 ---
 layout: academic
 section: home
-title: Xiangling Li | Bioelectronics & Medicine
-description: Xiangling Li develops soft bioelectronics for organ monitoring, biochemical sensing and closed-loop therapy. Explore research, publications and news.
+title: Xiangling Li | Subcutaneous Sensing and Implantable Bioelectronics
+description: Xiangling Li develops self-calibrating microneedles for subcutaneous sensing, closed-loop drug delivery systems and bioresorbable implants for organ monitoring.
 permalink: /
 ---
-<section class="showcase" aria-label="Research highlights" aria-roledescription="carousel">
-  <ul class="slides" id="highlights" tabindex="0" aria-label="Research topics">
-    <li>
-      <a class="slide array" href="/research/#stretchable">
-        <img src="/static/images/microneedles.webp" alt="" fetchpriority="high">
-        <strong>Stretchable electronics</strong>
-        <span>Flexible sensor arrays that move with living tissue</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide fabrication" href="/research/#biosensors">
-        <img src="/static/images/fabrication.webp" alt="">
-        <strong>Self-calibrating microneedle biosensors</strong>
-        <span>Measuring multiple biomarkers beneath the skin</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide circuitry" href="/research/#therapy">
-        <img src="/static/images/chip.webp" alt="">
-        <strong>Closed-loop therapy</strong>
-        <span>Linking glucose measurements to insulin delivery</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide hand" href="/research/#organ-monitoring">
-        <img src="/static/images/microneedles.webp" alt="">
-        <strong>Monitoring organ health during and after surgery</strong>
-        <span>Bioresorbable microneedles track tissue chemistry</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide synapse" href="/research/#neurochemistry">
-        <img src="/static/images/synapse.jpg" alt="">
-        <strong>Neurochemical sensing</strong>
-        <span>Detecting chemical signals between neurons</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide neural" href="/research/#neural-interfaces">
-        <img src="/static/images/probes.webp" alt="" loading="lazy">
-        <strong>Neural interfaces</strong>
-        <span>Implantable electrodes for brain–computer interfaces</span>
-      </a>
-    </li>
-    <li>
-      <a class="slide soft" href="/research/#autonomic">
-        <img src="/static/images/neural-interface.jpg" alt="" loading="lazy">
-        <strong>Soft implants</strong>
-        <span>Long-term interfaces with the autonomic nervous system</span>
-      </a>
-    </li>
-  </ul>
-  <button type="button" class="step previous" aria-controls="highlights" aria-label="Previous research topic" hidden>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg>
-  </button>
-  <button type="button" class="step next" aria-controls="highlights" aria-label="Next research topic" hidden>
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg>
-  </button>
-</section>
+<div class="home-lead">
+  <section class="reel" aria-label="Microneedle devices" aria-roledescription="slideshow">
+    <div class="reel-stage" id="device-photos">
+      {% for photo in site.data.devices %}
+      <img src="/static/images/{{ photo.file }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt_en }}"
+           data-caption="{{ photo.en }}" draggable="false"{% if forloop.first %} fetchpriority="high"{% else %} hidden{% endif %}>
+      {% endfor %}
+    </div>
+    <div class="reel-bar" hidden>
+      <span class="reel-caption"></span>
+      <div class="reel-controls">
+        <button type="button" class="reel-back" aria-controls="device-photos" aria-label="Previous photograph">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg>
+        </button>
+        <span class="reel-count"></span>
+        <button type="button" class="reel-next" aria-controls="device-photos" aria-label="Next photograph">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>
+        </button>
+        <button type="button" class="reel-toggle" aria-controls="device-photos" data-pause="Pause slideshow" data-play="Play slideshow">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M6 4h4v16H6zm8 0h4v16h-4z"/><path class="play" d="M6 3v18l14-9z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
 
-<section class="intro" aria-labelledby="welcome">
-  <div>
-    <h1 id="welcome">Bioelectronics for precision medicine</h1>
-    <p>I’m <a href="/about/" class="name">Xiangling Li</a>. I build flexible sensors that measure chemical changes in the body, from glucose beneath the skin to oxygen levels inside an organ during surgery.</p>
-    <p>My research combines microfabrication, electrochemistry and wireless electronics. I study how sensors can stay in contact with moving tissue and keep their readings accurate over time. I also use those measurements to guide treatment. In one project, we paired a microneedle glucose sensor with a patch that delivers insulin in response to the reading.</p>
+  <section class="intro" aria-labelledby="welcome">
+    <div class="intro-title">
+      <h1 id="welcome">Subcutaneous sensing and implantable bioelectronics</h1>
+      <a class="portrait" href="/about/" aria-label="About Xiangling Li">
+        <img src="/static/images/xiangling-li.jpg" alt="Xiangling Li" width="480" height="639">
+      </a>
+    </div>
+    <p>I’m <a href="/about/" class="name">Xiangling Li</a>. I develop sensors that measure chemical changes just beneath the skin and deep inside organs.</p>
+    <p>I use self-calibrating microneedles to track metabolites and electrolytes in interstitial fluid. I also study how glucose readings can guide insulin delivery. My stretchable, bioresorbable implants track local changes in oxygen and metabolism during and after surgery.</p>
     <div class="inline-links">
       <a href="/about/">About me <span aria-hidden="true">→</span></a>
       <a href="https://scholar.google.com/citations?user=-D4V2wkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
       <a href="https://orcid.org/0000-0002-8177-9719">ORCID <span aria-hidden="true">↗</span></a>
     </div>
+  </section>
+</div>
+
+<section class="showcase" aria-labelledby="topics-heading">
+  <h2 id="topics-heading">Research highlights</h2>
+  <div class="topics-window">
+    <ul class="slides" id="highlights" tabindex="0" aria-label="Research topics">
+      <li>
+        <a class="slide array" href="/research/#stretchable">
+          <img src="/static/images/barbed-microneedles.webp" alt="" draggable="false">
+          <strong>Stretchable electronics</strong>
+          <span>Microneedle arrays that stretch with soft tissue</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide fabrication" href="/research/#biosensors">
+          <img src="/static/images/fabrication.webp" alt="" draggable="false">
+          <strong>Self-calibrating microneedle biosensors</strong>
+          <span>Tracking nine biomarkers beneath the skin</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide circuitry" href="/research/#therapy">
+          <img src="/static/images/chip.webp" alt="" draggable="false">
+          <strong>Closed-loop therapy</strong>
+          <span>Using glucose readings to guide insulin delivery</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide hand" href="/research/#organ-monitoring">
+          <img src="/static/images/array-circuit.webp" alt="" draggable="false">
+          <strong>Monitoring organ health during and after surgery</strong>
+          <span>Bioresorbable sensors for the kidney and intestine</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide synapse" href="/research/#neurochemistry">
+          <img src="/static/images/synapse.jpg" alt="" draggable="false">
+          <strong>Neurochemical sensing</strong>
+          <span>Detecting chemical signals between neurons</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide neural" href="/research/#neural-interfaces">
+          <img src="/static/images/probes.webp" alt="" draggable="false" loading="lazy">
+          <strong>Neural interfaces</strong>
+          <span>Implantable electrodes for brain–computer interfaces</span>
+        </a>
+      </li>
+      <li>
+        <a class="slide soft" href="/research/#autonomic">
+          <img src="/static/images/neural-interface.jpg" alt="" draggable="false" loading="lazy">
+          <strong>Soft implants</strong>
+          <span>Long-term interfaces with the autonomic nervous system</span>
+        </a>
+      </li>
+    </ul>
+    <button type="button" class="step previous" aria-controls="highlights" aria-label="Previous research topic" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg>
+    </button>
+    <button type="button" class="step next" aria-controls="highlights" aria-label="Next research topic" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg>
+    </button>
   </div>
-  <a class="portrait" href="/about/" aria-label="About Xiangling Li">
-    <img src="/static/images/xiangling-li.jpg" alt="Xiangling Li" width="480" height="639">
-  </a>
 </section>
 
 <section id="news" class="news" aria-labelledby="news-heading">
