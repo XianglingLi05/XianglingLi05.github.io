@@ -1,9 +1,10 @@
+discipline: Implantable <br>Biosensing Systems
+
 en:
   prefix: ""
   name: Xiangling Li
-  discipline: Implantable <br><span>Biosensing Systems</span>
   skip: Skip to content
-  brand: Xiangling Li home
+  brand: Implantable Biosensing Systems home
   menu: Menu
   close: Close
   main: Main
@@ -36,9 +37,8 @@ en:
 zh-CN:
   prefix: /zh
   name: 李湘凌
-  discipline: 植入式<br><span>生物传感系统</span>
   skip: 跳至正文
-  brand: 李湘凌的学术主页
+  brand: Implantable Biosensing Systems 首页
   menu: 菜单
   close: 关闭
   main: 主导航
