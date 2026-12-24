@@ -1,7 +1,7 @@
 en:
   prefix: ""
   name: Xiangling Li
-  discipline: Bioelectronics<br>&amp; Medicine
+  discipline: Implantable <br><span>Biosensing Systems</span>
   skip: Skip to content
   brand: Xiangling Li home
   menu: Menu
@@ -36,7 +36,7 @@ en:
 zh-CN:
   prefix: /zh
   name: 李湘凌
-  discipline: 生物电子学<br>与医学
+  discipline: 植入式<br><span>生物传感系统</span>
   skip: 跳至正文
   brand: 李湘凌的学术主页
   menu: 菜单
