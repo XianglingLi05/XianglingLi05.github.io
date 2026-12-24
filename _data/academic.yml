@@ -1,0 +1,69 @@
+en:
+  prefix: ""
+  name: Xiangling Li
+  discipline: Bioelectronics<br>&amp; Medicine
+  skip: Skip to content
+  brand: Xiangling Li home
+  menu: Menu
+  close: Close
+  main: Main
+  language: Language
+  home: Home
+  research: Research
+  about: About
+  publications: Publications
+  news: News
+  contact: Contact
+  invitation: I welcome questions about my research and proposals for collaboration.
+  profiles: Academic profiles
+  top: Back to top
+  papers:
+    equal: Equal contribution
+    corresponding: Corresponding author
+    filters: Filter publications
+    search: Search titles, authors, journals or DOI
+    year: Publication year
+    all: All years
+    reset: Reset
+    empty: No publications match these filters. Try another search term or select all years.
+    preprint: Preprint
+    review: 2026 in review
+    highlight: highlight
+    interview: Hunan TV interview
+    highly_cited: ESI Highly Cited Paper
+    ministry: Ministry of Science and Technology of China
+
+zh-CN:
+  prefix: /zh
+  name: 李湘凌
+  discipline: 生物电子学<br>与医学
+  skip: 跳至正文
+  brand: 李湘凌的学术主页
+  menu: 菜单
+  close: 关闭
+  main: 主导航
+  language: 语言切换
+  home: 首页
+  research: 研究方向
+  about: 个人简介
+  publications: 学术论文
+  news: 最新动态
+  contact: 联系方式
+  invitation: 欢迎来信交流研究问题，探讨合作机会。
+  profiles: 学术主页
+  top: 返回顶部
+  papers:
+    equal: 同等贡献
+    corresponding: 通讯作者
+    filters: 筛选论文
+    search: 搜索题名、作者、期刊或 DOI
+    year: 发表年份
+    all: 全部年份
+    reset: 重置
+    empty: 未找到符合条件的论文。请尝试其他关键词，或选择全部年份。
+    preprint: 预印本
+    review: 2026 年度回顾
+    highlight: 研究亮点
+    interview: 湖南卫视采访
+    highly_cited: ESI 高被引论文
+    ministry: 中华人民共和国科学技术部

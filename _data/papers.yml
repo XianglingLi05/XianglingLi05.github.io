@@ -3,6 +3,7 @@
 - id: 23
   year: 2026
   title: "Continuous molecular monitoring using electrochemical aptamer-based sensors: Remaining challenges for long-term in vivo deployment"
+  title_zh: 基于电化学适配体传感器的连续分子监测及其长期体内应用面临的挑战
   authors: "Shibo Liu†, Xiangling Li†, and Wei Ouyang*"
   journal: Advanced Science
   citation: "13, e77896"
@@ -11,6 +12,7 @@
 - id: 22
   year: 2026
   title: A programmable bioresorbable electrochemical microneedle sensor array for perioperative monitoring of organ health
+  title_zh: 用于围术期器官健康监测的可编程、可生物吸收电化学微针传感器阵列
   authors: "Xiangling Li, Shibo Liu, Jingshan Mo, Cheng Yang, Gen Li, Mingwei Zhou, Jaehyeon Ryu, Matthew Morales, Hui Fang, and Wei Ouyang*"
   journal: Nature Biomedical Engineering
   citation: "10, 2345–2362"
@@ -19,6 +21,7 @@
 - id: 21
   year: 2025
   title: Nanospikes combined with liquid-like polymer coating deliverable microparticles to improve dispersion and biofouling resistance
+  title_zh: 纳米尖刺与类液态聚合物涂层协同提升可递送微粒的分散性和抗生物污染能力
   authors: "Chengduan Yang, Baoming Liang, Shu Zhang, Yao Shen, Cheng Yang, Ziqi Liu, Xiangling Li, Xi Xie, Fanmao Liu, Guozhi Huang*, Ji Wang*, and Hui-Jiuan Chen*"
   journal: Materials & Design
   citation: "253, 113843"
@@ -27,6 +30,7 @@
 - id: 20
   year: 2025
   title: Self-calibrating multiplexed microneedle electrode array for continuous mapping of subcutaneous multi-analytes in diabetes
+  title_zh: 利用自校准多通道微针电极阵列连续测绘糖尿病模型中多种皮下分析物的浓度分布
   authors: "Xiangling Li*, Shantao Zheng, Mengyi He, Xinshuo Huang, Cheng Yang, Jingshan Mo, Jingbo Yang, Chengduan Yang, Huijiuan Chen, and Xi Xie*"
   journal: The Innovation
   citation: "6, 100781"
@@ -35,6 +39,7 @@
 - id: 19
   year: 2024
   title: "Enzymatic production of xylooligosaccharide from lignocellulosic and marine biomass: A review of current progress, challenges, and its applications in food sectors"
+  title_zh: 利用木质纤维素和海洋生物质酶法制备低聚木糖的研究进展、挑战及食品应用
   authors: "Yuanqing Lin, Yuting Dong, Xiangling Li, Jinzhong Cai, Lixi Cai, and Guangya Zhang"
   journal: International Journal of Biological Macromolecules
   citation: "277, 134014"
@@ -43,6 +48,7 @@
 - id: 18
   year: 2023
   title: Helical microfilament-electrode-based semi-implantable biosensors for in vivo electrochemical detection
+  title_zh: 用于体内电化学检测的螺旋微丝电极半植入式生物传感器
   authors: "Mengyi He, Shuang Huang, Shantao Zheng, Chuanjie Yao, Zhengjie Liu, Xinshuo Huang, Xiangling Li, Baoming Liang, Ji Wang, Yan Li, Hui-Jiuan Chen, Jing Liu*, and Xi Xie*"
   journal: Advanced Engineering Materials
   citation: "25, 2300735"
@@ -51,6 +57,7 @@
 - id: 17
   year: 2023
   title: A 3D-printed microneedle extraction system integrated with patterned electrodes for minimally invasive transdermal detection
+  title_zh: 集成图案化电极的 3D 打印微针采样系统及其在微创经皮检测中的应用
   authors: "Changyuan Zhan, Fanmao Liu, Zhiran Shen, Xinshuo Huang, Shuang Huang, Xiangling Li, Jing Liu, Jiang Yang, Jiefeng Xu, Xi Xie*, and Hui-Jiuan Chen*"
   journal: Biomaterials Science
   citation: "11, 3737–3749"
@@ -59,6 +66,7 @@
 - id: 16
   year: 2022
   title: Smart diaper based on integrated multiplex carbon nanotube-coated electrode array sensors for in situ urine monitoring
+  title_zh: 集成碳纳米管涂层多通道电极阵列的智能尿布及其在尿液原位监测中的应用
   authors: "Xiangling Li†, Changyuan Zhan†, Qiqi Huang†, Mengyi He, Cheng Yang, Chengduan Yang, Xinshuo Huang, Meiwan Chen, Xi Xie*, and Hui-Jiuan Chen*"
   journal: ACS Applied Nano Materials
   citation: "5, 4767–4778"
@@ -67,6 +75,7 @@
 - id: 15
   year: 2022
   title: Cellular nanointerface of vertical nanostructure arrays and its applications
+  title_zh: 垂直纳米结构阵列与细胞之间的纳米界面及其应用
   authors: "Aihua Zhang, Jiaru Fang, Xiangling Li, Ji Wang, Meiwan Chen, Hui-Jiuan Chen, Gen He, and Xi Xie*"
   journal: Nanoscale Advances
   citation: "4, 1844–1867"
@@ -75,6 +84,7 @@
 - id: 14
   year: 2022
   title: Intelligent wireless theranostic contact lens for electrical sensing and regulation of intraocular pressure
+  title_zh: 用于眼压电学传感与调控的无线智能诊疗一体化隐形眼镜
   authors: "Cheng Yang, Qianni Wu, Junqing Liu, Jingshan Mo, Xiangling Li, Chengduan Yang, Ziqi Liu, Jingbo Yang, Lelun Jiang, Weirong Chen, Hui-Jiuan Chen, Ji Wang, and Xi Xie*"
   journal: Nature Communications
   citation: "13, 2556"
@@ -83,6 +93,7 @@
 - id: 13
   year: 2022
   title: Semi-implantable bioelectronics
+  title_zh: 半植入式生物电子器件
   authors: "Jiaru Fang, Shuang Huang, Fanmao Liu, Gen He, Xiangling Li, Xinshuo Huang, Hui-Jiuan Chen, and Xi Xie"
   journal: Nano-Micro Letters
   citation: "14, 125"
@@ -91,6 +102,7 @@
 - id: 12
   year: 2022
   title: Deliverable microparticles coated with nano-forest like structure to improve dispersion and biofouling resistance
+  title_zh: 利用纳米森林状结构涂层提高可递送微粒的分散性和抗生物污染能力
   authors: "Chengduan Yang, Baoming Liang, Cheng Yang, Ziqi Liu, Xiangling Li, Xi Xie, Fanmao Liu, Ji Wang, and Hui-Jiuan Chen"
   journal: SSRN
   citation: "4125912"
@@ -100,6 +112,7 @@
 - id: 11
   year: 2021
   title: A fully integrated closed-loop system based on mesoporous microneedles-iontophoresis for diabetes treatment
+  title_zh: 基于介孔微针与离子导入技术的全集成糖尿病闭环治疗系统
   authors: "Xiangling Li†, Xinshuo Huang†, Jingshan Mo, Hao Wang, Qiqi Huang, Cheng Yang, Tao Zhang, Hui-Jiuan Chen, Tian Hang, Fanmao Liu, Lelun Jiang, Qianni Wu, Hongbo Li, Ning Hu, and Xi Xie*"
   journal: Advanced Science
   citation: "8, 2100827"
@@ -108,6 +121,7 @@
 - id: 10
   year: 2021
   title: "Wearable and implantable intraocular pressure biosensors: Recent progress and future prospects"
+  title_zh: 可穿戴与植入式眼压生物传感器的研究进展与展望
   authors: "Cheng Yang, Xinshuo Huang, Xiangling Li, Chengduan Yang, Tao Zhang, Qianni Wu, Dong Liu, Haotian Lin, Weirong Chen, Ning Hu, and Xi Xie*"
   journal: Advanced Science
   citation: "8, 2002971"
@@ -116,6 +130,7 @@
 - id: 9
   year: 2021
   title: Liquid-like polymer coating as a promising candidate for reducing electrode contamination and noise in complex biofluids
+  title_zh: 利用类液态聚合物涂层减少复杂生物流体中的电极污染和噪声
   authors: "Chengduan Yang†, Cheng Yang†, Xiangling Li, Aihua Zhang, Gen He, Qianni Wu, Xingxing Liu, Shuang Huang, Xinshuo Huang, Guofeng Cui, Ning Hu*, Xi Xie*, and Tian Hang*"
   journal: ACS Applied Materials & Interfaces
   citation: "13, 4450–4462"
@@ -124,6 +139,7 @@
 - id: 8
   year: 2021
   title: Liquid-like layer coated intraocular lens for posterior capsular opacification prevention
+  title_zh: 用于预防后囊膜混浊的类液态涂层人工晶状体
   authors: "Qianni Wu†, Dong Liu†, Wan Chen, Hui Chen, Cheng Yang, Xiangling Li, Chengduan Yang, Haotian Lin, Shuyi Chen, Ning Hu*, Weirong Chen*, and Xi Xie*"
   journal: Applied Materials Today
   citation: "23, 100981"
@@ -132,6 +148,7 @@
 - id: 7
   year: 2020
   title: "Vertical nanowire array-based biosensors: Device design strategies and biomedical applications"
+  title_zh: 基于垂直纳米线阵列的生物传感器设计策略及生物医学应用
   authors: "Xiangling Li†, Jingshan Mo†, Jiaru Fang†, Dongxin Xu†, Cheng Yang, Meng Zhang, Hongbo Li, Xi Xie*, Ning Hu*, and Fanmao Liu*"
   journal: Journal of Materials Chemistry B
   citation: "8, 7609–7632"
@@ -140,6 +157,7 @@
 - id: 6
   year: 2020
   title: Emerging roles of 1D vertical nanostructures in orchestrating immune cell functions
+  title_zh: 一维垂直纳米结构在调控免疫细胞功能中的新作用
   authors: "Yaping Chen, Ji Wang, Xiangling Li, Ning Hu, Nicolas H. Voelcker*, Xi Xie*, and Roey Elnathan*"
   journal: Advanced Materials
   citation: "32, 2001668"
@@ -148,6 +166,7 @@
 - id: 5
   year: 2020
   title: "Nanoneedle platforms: The many ways to pierce the cell membrane"
+  title_zh: 纳米针平台穿透细胞膜的多种方式
   authors: "Gen He, Ning Hu, Alexander M. Xu, Xiangling Li, Yunlong Zhao, and Xi Xie*"
   journal: Advanced Functional Materials
   citation: "30, 1909890"
@@ -156,6 +175,7 @@
 - id: 4
   year: 2020
   title: Smartphone-powered iontophoresis-microneedle array patch for controlled transdermal delivery
+  title_zh: 由智能手机供电的离子导入微针阵列贴片及其在可控经皮递送中的应用
   authors: "Jingbo Yang, Yanjun Li, Rui Ye, Ying Zheng, Xiangling Li, Yuzhen Chen, Xi Xie*, and Lelun Jiang*"
   journal: Microsystems & Nanoengineering
   citation: "6, 112"
@@ -164,6 +184,7 @@
 - id: 3
   year: 2020
   title: Anomalous dispersion of bioinspired flower-like microparticles for oil/water separation
+  title_zh: 仿生花状微粒的反常分散行为及其在油水分离中的应用
   authors: "Chengduan Yang, Xinshuo Huang, Quanchang Jin, Cheng Yang, Di Liu, Xiangling Li, Lingfei Zhou, Jianming Li, Tao Zhang, Dehua Xia, Manrong Li, Xi Xie*, and Hui-Jiuan Chen*"
   journal: Nanotechnology
   citation: "31, 095712"
@@ -172,6 +193,7 @@
 - id: 2
   year: 2019
   title: Reduced graphene oxide nanohybrid-assembled microneedles as mini-invasive electrodes for real-time transdermal biosensing
+  title_zh: 基于还原氧化石墨烯纳米杂化材料组装的微针及其在微创实时经皮生物传感中的应用
   authors: "Quanchang Jin, Hui-Jiuan Chen, Xiangling Li, Xinshuo Huang, Qianni Wu, Gen He, Tian Hang, Chengduan Yang, Zhen Jiang, Enlai Li, Aihua Zhang, Zhihong Lin, Fanmao Liu*, and Xi Xie*"
   journal: Small
   citation: "15, 1804298"
@@ -180,6 +202,7 @@
 - id: 1
   year: 2019
   title: Hierarchical graphene/nanorods-based H₂O₂ electrochemical sensor with self-cleaning and anti-biofouling properties
+  title_zh: 具有自清洁和抗生物污染性能的石墨烯/纳米棒分级结构过氧化氢电化学传感器
   authors: "Tian Hang†, Shuai Xiao†, Cheng Yang, Xiangling Li, Chan Guo, Gen He, Baohong Li, Chengduan Yang, Hui-Jiuan Chen, Fanmao Liu, Shaozhi Deng, Yu Zhang*, and Xi Xie*"
   journal: "Sensors and Actuators B: Chemical"
   citation: "289, 15–23"

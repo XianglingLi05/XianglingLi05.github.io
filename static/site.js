@@ -1,15 +1,28 @@
 (() => {
   const header = document.querySelector('.masthead');
   const menu = document.querySelector('.menu-toggle');
+  const menuLabel = menu.querySelector('span');
+  const menuText = menuLabel.textContent;
   const nav = document.querySelector('#nav');
+  const languageLinks = header.querySelectorAll('.language a');
   const compact = matchMedia('(max-width: 960px)');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
   function setMenu(open) {
     nav.classList.toggle('expanded', open);
     menu.setAttribute('aria-expanded', String(open));
-    menu.querySelector('span').textContent = open ? 'Close' : 'Menu';
+    menuLabel.textContent = open ? menu.dataset.close : menuText;
   }
+
+  // Each language has its own static URL. Keep deep links to the same section.
+  function syncLanguageLinks() {
+    languageLinks.forEach(link => {
+      link.hash = location.hash;
+      link.search = location.search;
+    });
+  }
+  syncLanguageLinks();
+  window.addEventListener('hashchange', syncLanguageLinks);
 
   menu.hidden = false;
   menu.addEventListener('click', () => setMenu(!nav.classList.contains('expanded')));
@@ -90,10 +103,14 @@
     const empty = document.querySelector('.no-results');
     const tidy = text => text.toLowerCase().replace(/[-–‐‑]/g, ' ').trim();
     const records = papers.map(paper => ({
-      paper, text: tidy(paper.textContent + ' ' + paper.querySelector('a').href)
+      paper, text: tidy([paper.textContent, paper.dataset.titleZh, paper.querySelector('a').href].join(' '))
     }));
     const years = new Set(papers.map(paper => paper.dataset.year));
     years.forEach(value => year.add(new Option(value, value)));
+    const params = new URLSearchParams(location.search);
+    search.value = params.get('q') || '';
+    if (years.has(params.get('year'))) year.value = params.get('year');
+
     function filter() {
       const words = tidy(search.value).split(/\s+/);
       let matches = 0;
@@ -103,7 +120,16 @@
         if (!paper.hidden) matches++;
       }
       empty.hidden = matches !== 0;
-      count.value = matches + (matches === 1 ? ' result' : ' results');
+      count.value = document.documentElement.lang === 'zh-CN'
+        ? `共 ${matches} 篇`
+        : matches + (matches === 1 ? ' result' : ' results');
+      const url = new URL(location.href);
+      for (const [key, value] of [['q', search.value], ['year', year.value]]) {
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+      }
+      if (url.href !== location.href) history.replaceState(history.state, '', url);
+      syncLanguageLinks();
     }
     function reset() {
       search.value = '';

@@ -1,12 +1,17 @@
+{% assign lang = page.lang | default: site.lang %}
+{% assign ui = site.data.academic[lang] %}
+{% assign en_path = page.url | remove_first: '/zh' %}
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-  <meta property="og:site_name" content="Xiangling Li">
+  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_path }}">
+  <link rel="alternate" hreflang="zh-CN" href="{{ site.url }}/zh{{ en_path }}">
+  <meta property="og:site_name" content="{{ ui.name }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
@@ -19,24 +24,28 @@
   <script src="/static/site.js" defer></script>
 </head>
 <body id="top" class="{{ page.section }}">
-  <a href="#main" class="skip">Skip to content</a>
+  <a href="#main" class="skip">{{ ui.skip }}</a>
   <header class="masthead">
     <div class="wrap bar">
-      <a class="brand" href="/" aria-label="Xiangling Li home">
+      <a class="brand" href="{{ ui.prefix }}/" aria-label="{{ ui.brand }}">
         <img src="/static/mark.svg" alt="" width="51" height="51">
-        <span>Xiangling Li</span>
-        <span class="discipline">Bioelectronics<br>&amp; Medicine</span>
+        <span>{{ ui.name }}</span>
+        <span class="discipline">{{ ui.discipline }}</span>
       </a>
-      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" hidden>
-        <span>Menu</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
+      <button type="button" class="menu-toggle" aria-controls="nav" aria-expanded="false" data-close="{{ ui.close }}" hidden>
+        <span>{{ ui.menu }}</span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>
       </button>
-      <nav id="nav" aria-label="Main">
-        <a href="/"{% if page.section == 'home' %} aria-current="page"{% endif %}>Home</a>
-        <a href="/research/"{% if page.section == 'research' %} aria-current="page"{% endif %}>Research</a>
-        <a href="/about/"{% if page.section == 'about' %} aria-current="page"{% endif %}>About</a>
-        <a href="/publications/"{% if page.section == 'publications' %} aria-current="page"{% endif %}>Publications</a>
-        <a href="/#news">News</a>
-        <a href="#contact">Contact</a>
+      <nav id="nav" aria-label="{{ ui.main }}">
+        <a href="{{ ui.prefix }}/"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ ui.home }}</a>
+        <a href="{{ ui.prefix }}/research/"{% if page.section == 'research' %} aria-current="page"{% endif %}>{{ ui.research }}</a>
+        <a href="{{ ui.prefix }}/about/"{% if page.section == 'about' %} aria-current="page"{% endif %}>{{ ui.about }}</a>
+        <a href="{{ ui.prefix }}/publications/"{% if page.section == 'publications' %} aria-current="page"{% endif %}>{{ ui.publications }}</a>
+        <a href="{{ ui.prefix }}/#news">{{ ui.news }}</a>
+        <a href="#contact">{{ ui.contact }}</a>
+      </nav>
+      <nav class="language" aria-label="{{ ui.language }}">
+        <a href="{{ en_path }}" lang="en" hreflang="en" aria-label="English"{% if lang == 'en' %} aria-current="true"{% endif %}><span>English</span><abbr aria-hidden="true">EN</abbr></a>
+        <a href="/zh{{ en_path }}" lang="zh-CN" hreflang="zh-CN"{% if lang == 'zh-CN' %} aria-current="true"{% endif %}>中文</a>
       </nav>
     </div>
   </header>
@@ -49,11 +58,11 @@
     <div class="wrap">
       <div class="contacts">
         <div>
-          <h2>Contact</h2>
-          <p>I welcome questions about my research and proposals for collaboration.</p>
+          <h2>{{ ui.contact }}</h2>
+          <p>{{ ui.invitation }}</p>
           <a class="email" href="mailto:lixiangling05@outlook.com">lixiangling05@outlook.com</a>
         </div>
-        <nav aria-label="Academic profiles" class="foot-links">
+        <nav aria-label="{{ ui.profiles }}" class="foot-links">
           <a href="https://scholar.google.com/citations?user=-D4V2wkAAAAJ&amp;hl=en">Google Scholar</a>
           <a href="https://orcid.org/0000-0002-8177-9719">ORCID</a>
           <a href="https://www.researchgate.net/profile/Xiangling-Li-8">ResearchGate</a>
@@ -61,8 +70,8 @@
         </nav>
       </div>
       <div class="colophon">
-        <small>© {{ site.time | date: '%Y' }} Xiangling Li</small>
-        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        <small>© {{ site.time | date: '%Y' }} {{ ui.name }}</small>
+        <a href="#top">{{ ui.top }} <span aria-hidden="true">↑</span></a>
       </div>
     </div>
   </footer>
