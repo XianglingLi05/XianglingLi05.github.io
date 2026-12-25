@@ -37,7 +37,7 @@
 - file: wearable-glucose-monitor.webp
   width: 440
   height: 896
-  en: Wearable glucose monitoring
-  zh: 可穿戴葡萄糖监测系统
-  alt_en: A smartphone displays a glucose trend beside a sensor and circuit board worn on the upper arm.
-  alt_zh: 上臂佩戴传感器和电路板，旁边的手机显示葡萄糖变化曲线。
+  en: Closed-loop insulin delivery with mesoporous microneedles and iontophoresis
+  zh: 基于介孔微针与离子电渗的闭环胰岛素递送系统
+  alt_en: A phone displays glucose readings beside two microneedle patches on the upper arm. A flexible circuit uses glucose readings from one patch to control insulin delivery through the other.
+  alt_zh: 手机上显示葡萄糖变化曲线。上臂的柔性电路根据一枚微针贴片测得的葡萄糖浓度，控制另一枚贴片递送胰岛素。

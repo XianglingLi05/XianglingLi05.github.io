@@ -109,6 +109,7 @@ button svg { display: block; stroke: currentColor; stroke-width: 1.7; fill: none
   display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
   gap: 4.5%; align-items: center; margin: 24px 0 44px;
 }
+.reel { container-type: inline-size; }
 .reel-stage {
   position: relative; overflow: hidden; aspect-ratio: 1000 / 656;
   touch-action: pan-y pinch-zoom; border-radius: 12px;
@@ -125,7 +126,7 @@ button svg { display: block; stroke: currentColor; stroke-width: 1.7; fill: none
 .reel-bar, .reel-controls { display: flex; align-items: center; }
 .reel-bar {
   justify-content: space-between; font-size: .82em; color: var(--muted);
-  margin-top: 9px; line-height: 1.35; gap: 8px; min-height: 42px;
+  margin-top: 9px; line-height: 1.35; gap: 8px; min-height: max(42px, 2lh);
 }
 .reel-caption { text-wrap: balance; }
 .reel-controls { color: var(--navy); flex: none; }
@@ -137,6 +138,17 @@ button svg { display: block; stroke: currentColor; stroke-width: 1.7; fill: none
 .reel-controls .reel-toggle:hover { background: var(--link); }
 .reel-toggle svg { fill: currentColor; stroke: none; width: 18px; height: 18px; }
 .reel-toggle:not(.paused) .play, .reel-toggle.paused .pause { display: none; }
+/* Keep the controls steady when the longer caption appears. */
+@container (max-width: 490px) {
+  .reel-bar:lang(en) { min-height: 3lh; }
+}
+@container (max-width: 365px) {
+  .reel-bar:lang(en) { flex-direction: column; text-align: center; gap: 3px; }
+  .reel-caption:lang(en) { min-height: 2lh; align-content: center; }
+}
+@container (max-width: 310px) {
+  .reel-bar .reel-caption { min-height: 3lh; align-content: center; }
+}
 .intro-title {
   display: grid; grid-template-columns: minmax(0, 1fr) 18%;
   gap: 4%; align-items: center; margin-bottom: 18px;
